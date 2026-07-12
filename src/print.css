@@ -1,0 +1,67 @@
+/* print.css — 一頁履歷列印樣式。
+   將全站重排為 A4 簡潔版本,由 Hero「下載一頁履歷 PDF」按鈕觸發 window.print()。
+   目標:1–2 頁,黑字白底,版面不破。 */
+@page { size: A4; margin: 14mm 15mm; }
+
+@media print {
+  :root {
+    --ink: #111; --ink-2: #333; --ink-3: #555; --line: #ccc;
+    --accent: #111; --accent-d: #111; --accent-soft: #eee; --bg: #fff; --bg-alt: #fff;
+  }
+  html { scroll-behavior: auto; }
+  body { font-size: 10.5pt; line-height: 1.4; color: #111; background: #fff; }
+
+  /* 隱藏互動與裝飾元件 */
+  .nav, .foot, .hero__actions, .contact__actions,
+  .env__arrow, .skip-link, .nav__lang { display: none !important; }
+
+  /* 能力主張:列印時排成一行,節省版面 */
+  .caps { border: none; box-shadow: none; flex-direction: row; flex-wrap: wrap; gap: 0 4mm; margin-top: 2mm; }
+  .cap { border: none; padding: 0; animation: none; opacity: 1; gap: .4rem; }
+  .cap::before { display: none; }
+  .cap__label { font-size: 10pt; }
+
+  .section, .hero { padding-block: 0 !important; page-break-inside: avoid; }
+  .section { margin-bottom: 6mm; }
+  .section--alt, .section--contact { background: #fff !important; color: #111 !important; }
+  .section__title { font-size: 13pt; margin: 4mm 0 2mm; padding-left: 0; }
+  .section__title::before { display: none; }
+  .section--contact .section__title { color: #111 !important; }
+
+  .wrap { max-width: none; padding: 0; }
+
+  /* Hero → 標題列 */
+  .hero__grid { display: block; }
+  .hero__eyebrow { font-size: 9pt; color: #555; margin-bottom: 1mm; }
+  .hero__headline { font-size: 18pt; margin-bottom: 1.5mm; }
+  .hero__subhead { font-size: 10.5pt; max-width: none; margin-bottom: 2mm; color: #333; }
+  .badges { margin-bottom: 0; }
+  .badge { background: #eee !important; color: #111 !important; padding: .5mm 2mm; }
+
+  /* About */
+  .about__grid { display: block; }
+  .about__photo { display: none; }
+
+  /* Pillars → 一行帶過 */
+  .pillars { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2mm; }
+  .pillar { border: none; padding: 0; box-shadow: none; }
+  .pillar:hover { transform: none; box-shadow: none; }
+  .pillar__desc { font-size: 9pt; }
+
+  /* Cases */
+  .cases { gap: 3mm; }
+  .case { border: 1px solid #ccc; box-shadow: none; padding: 3mm 4mm; page-break-inside: avoid; }
+  .case__title { font-size: 12pt; }
+  .case__context { margin-bottom: 2mm; }
+  .case__grid { grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .case__col--results { background: #f4f4f4 !important; padding: 2mm 3mm; }
+  .case__results li::before { content: "▸"; }
+
+  .method__principle { font-size: 11pt; }
+  .env { border: none; padding: 0; }
+  .env__step { background: #111 !important; }
+
+  .contact__line { color: #333 !important; font-size: 11pt; }
+
+  a[href^="http"]::after { content: ""; }
+}
