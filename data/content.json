@@ -11,12 +11,12 @@
         "en": "Frank Li | AI-Enabled Project Manager, PMP & iPAS AI Application Planner"
       },
       "description": {
-        "zh": "李家豪 Frank Li，能親手打造 AI 工作流的專案經理（PMP、iPAS AI 應用規劃師）。專注高齡、教育、非營利與 ESG 領域的數位轉型與 AI 導入，把跨國統計報告產製週期從 4 週壓到 5 天。",
-        "en": "Frank Li — an AI-enabled project manager (PMP, iPAS AI Application Planner) who builds workflows, not just decks. Digital transformation and AI adoption across ageing, education, non-profit and ESG. Cut a cross-border reporting cycle from 4 weeks to 5 days."
+        "zh": "李家豪 Frank Li，能親手打造 AI 工作流的專案經理（PMP、iPAS AI 應用規劃師）。專注高齡 × 教育 × 專案管理 × AI，把跨國統計報告產製週期從 4 週壓到 5 天。",
+        "en": "Frank Li — an AI-enabled project manager (PMP, iPAS AI Application Planner) who builds workflows, not just decks. Working at the intersection of ageing, education, project management and AI. Cut a cross-border reporting cycle from 4 weeks to 5 days."
       },
       "keywords": {
-        "zh": "專案經理, PMP, AI 導入, 數位轉型, 高齡, 健康促進, 跨國專案, ESG, AI 工作流, Project Manager, AI workflow, iPAS, AI 應用規劃師",
-        "en": "Project Manager, PMP, AI adoption, digital transformation, ageing, health promotion, cross-border programme, ESG, AI workflow, iPAS, AI Application Planner"
+        "zh": "專案經理, PMP, AI 導入, AI 工作流, 高齡, 教育, 健康促進, 跨國專案, 教育策展, Project Manager, AI workflow, iPAS, AI 應用規劃師",
+        "en": "Project Manager, PMP, AI adoption, AI workflow, ageing, education, cross-border programme, education curation, iPAS, AI Application Planner"
       }
     }
   },
@@ -188,8 +188,8 @@
       "en": "A project manager who builds the AI workflow himself"
     },
     "subhead": {
-      "zh": "高齡 × 教育 × 非營利 × ESG 領域的數位轉型與 AI 導入。我不只交付簡報，我交付會自己運轉的工具與產線。",
-      "en": "Digital transformation and AI adoption across ageing, education, non-profit and ESG. I don't just deliver decks — I deliver tools and production lines that run on their own."
+      "zh": "高齡 × 教育 × 專案管理 × AI。我不只交付簡報，我交付會自己運轉的工具與產線。",
+      "en": "Ageing × Education × Project Management × AI. I don't just deliver decks — I deliver tools and production lines that run on their own."
     },
     "capabilities": [
       {
@@ -239,9 +239,18 @@
       },
       {
         "type": "print",
+        "mode": "one",
         "label": {
-          "zh": "下載一頁履歷 PDF",
-          "en": "Download 1-page résumé"
+          "zh": "一頁式履歷 PDF",
+          "en": "1-page résumé PDF"
+        }
+      },
+      {
+        "type": "print",
+        "mode": "full",
+        "label": {
+          "zh": "完整履歷 PDF",
+          "en": "Full résumé PDF"
         }
       }
     ],
@@ -378,8 +387,8 @@
         "en": "Stakeholder matching system"
       },
       "context": {
-        "zh": "回憶促進計畫需將 90 位引導員與 30+ 據點、時段、對象條件配對，原本靠人工試算表逐筆比對。",
-        "en": "The programme had to match 90 facilitators against 30+ sites, time slots and eligibility rules — originally by hand in spreadsheets."
+        "zh": "回憶促進計畫需將 89 位引導員與 30+ 據點、時段、對象條件配對，原本靠人工試算表逐筆比對。",
+        "en": "The programme had to match 89 facilitators against 30+ sites, time slots and eligibility rules — originally by hand in spreadsheets."
       },
       "role": {
         "zh": "設計並建置媒合管理系統，把配對規則寫成可重複執行的流程。",
@@ -399,11 +408,11 @@
       },
       "results": {
         "zh": [
-          "90 位引導員與 30+ 據點的媒合由人工試算改為系統化流程，單次媒合改版時間大幅下降",
+          "89 位引導員與 30+ 據點的媒合由人工試算改為系統化流程，單次媒合改版時間大幅下降",
           "配對條件與異動可追溯，降低漏配與重複派工"
         ],
         "en": [
-          "Matching 90 facilitators across 30+ sites moved from manual spreadsheets to a systematic flow, cutting the time per revision",
+          "Matching 89 facilitators across 30+ sites moved from manual spreadsheets to a systematic flow, cutting the time per revision",
           "Criteria and changes became traceable, reducing mis-assignments"
         ]
       },
@@ -498,43 +507,49 @@
       "images": []
     },
     {
-      "id": "facilitator-training",
+      "id": "ge-issue-curation",
       "pillar": {
         "zh": "教育資源整合",
         "en": "Education curation"
       },
       "title": {
-        "zh": "引導員四階段培訓",
-        "en": "Four-stage facilitator training"
+        "zh": "通識議題策展：台灣故事便當屋・媒體素養・ETC",
+        "en": "Issue curation in general education: Taiwan Story Bento, media literacy & ETC"
       },
       "context": {
-        "zh": "透過四階段培訓機制，給予一定據點帶領品質。",
-        "en": "A four-stage training mechanism that holds facilitation quality consistent across sites."
+        "zh": "臺北醫學大學通識教育中心一般通識組配合教育部與校務發展，要從無到有在校內推廣媒體素養與社會議題關懷，同時建立學生願意主動參與的學習與交流場域。",
+        "en": "The general-education division at Taipei Medical University, in line with Ministry of Education goals, had to launch media-literacy and social-issue engagement from scratch — and build spaces students would join of their own accord."
       },
       "role": {
-        "zh": "規劃並執行四階段培訓架構，建立可複製的賦能流程。",
-        "en": "Designed and ran a four-stage training structure — a repeatable enablement flow."
+        "zh": "從零啟動議題策展專案：盤點並引進外部資源、設計系列活動、帶領學生團隊，並負責新媒體溝通。",
+        "en": "Started the curation programme from zero: brought in external partners, designed event series, led student teams and ran new-media communication."
       },
       "actions": {
         "zh": [
-          "把培訓拆為四階段，對應從認知到實作的能力遞進",
-          "整理教材與帶領準則，降低不同梯次的落差",
-          "設計回饋與抽查機制，維持帶領品質"
+          "從零啟動媒體素養推廣，引進台灣媒體觀察教育基金會與《報導者》教材，合辦師資與 TA 賦能工作坊",
+          "發展「台灣故事便當屋」系列講座，以午間軟性氛圍串聯媒觀、報導者、1095 文史工作室、戲偶子劇團、胞子囊電影院等夥伴",
+          "創立 ETC（English True Corner）午間英語交流平台，組成 6 人學生團隊共同企劃",
+          "執行新媒體文案與社群經營，企劃「選課小錦囊」「選課小學堂」等受眾導向單元"
         ],
         "en": [
-          "Split training into four stages, from concept to practice",
-          "Standardised materials and facilitation guidelines across cohorts",
-          "Added feedback and spot-checks to hold quality"
+          "Launched media-literacy outreach from zero, bringing in materials from the Taiwan Media Watch Foundation and The Reporter, and co-running educator and TA workshops",
+          "Created the \"Taiwan Story Bento\" lunchtime talk series with partners including Media Watch, The Reporter, 1095 Culture Studio, a puppet theatre company and an indie cinema",
+          "Founded ETC (English True Corner), a lunchtime English exchange, with a 6-person student planning team",
+          "Wrote new-media copy and ran social channels, with audience-led series such as course-selection tips"
         ]
       },
       "results": {
         "zh": [
-          "以四階段架構完訓 90 位引導員，帶領準則一致化",
-          "培訓教材與流程模板化，可套用於後續梯次"
+          "「台灣故事便當屋」舉辦 5 場，串聯 5 個外部合作單位",
+          "媒體素養推廣：辦理 2 場師資／TA 賦能工作坊",
+          "ETC 舉辦 24 場、累計 306 人次參與",
+          "新媒體產出：76 篇 IG、107 篇 FB 貼文、2 場直播、5 集 Podcast、3 部短影片"
         ],
         "en": [
-          "Trained 90 facilitators through a four-stage structure with unified guidelines",
-          "Templated materials and process for reuse in later cohorts"
+          "Ran 5 \"Taiwan Story Bento\" sessions with 5 external partners",
+          "Media literacy: 2 enablement workshops for educators and TAs",
+          "ETC: 24 sessions, 306 attendances in total",
+          "New media: 76 Instagram and 107 Facebook posts, 2 livestreams, 5 podcast episodes, 3 short videos"
         ]
       },
       "links": [],
@@ -551,8 +566,8 @@
         "en": "GE course clusters & lookup system"
       },
       "context": {
-        "zh": "大學通識教育中心有大量課程與修課領域資訊對應問題，師生不易查找；同時需策展推廣永續等主題課群。",
-        "en": "A university general-education centre had courses poorly mapped to study domains, making them hard for staff and students to search — while sustainability-themed clusters needed curation and promotion."
+        "zh": "大學通識教育中心有大量課程與修課領域資訊對應問題，師生不易查找；同時需推廣永續發展議題課群。",
+        "en": "A university general-education centre had courses poorly mapped to study domains, making them hard for staff and students to search — while sustainability-themed clusters needed promotion."
       },
       "role": {
         "zh": "整合課程資料建置查詢系統，並策劃課群推廣與共感活動。",
@@ -562,22 +577,22 @@
         "zh": [
           "整理 231 筆課程資料，建立可依領域查詢的系統",
           "以三層次理念規劃 6 大課群、27 門課程",
-          "策劃「台灣故事便當屋」等共感活動與成果發表推廣"
+          "以學習地圖與機制優化提升參與誘因，並錄製 8 部課程宣傳影片推廣"
         ],
         "en": [
           "Structured 231 course records into a domain-based lookup system",
           "Planned 6 course clusters and 27 courses on a three-tier model",
-          "Curated themed events and showcases to drive participation"
+          "Raised participation through a learning map and scheme improvements, promoted with 8 course videos"
         ]
       },
       "results": {
         "zh": [
           "231 筆課程資訊由分散查找改為單一查詢系統",
-          "推廣 6 大課群、27 門課程，並辦理 4 場共感活動與 4 場成果發表"
+          "推廣 6 大課群、27 門課程，辦理 4 場成果發表"
         ],
         "en": [
           "231 course records moved from scattered lookup into one system",
-          "Promoted 6 clusters / 27 courses with 4 signature events and 4 showcases"
+          "Promoted 6 clusters / 27 courses with 4 showcases"
         ]
       },
       "links": [],
@@ -737,8 +752,8 @@
           "en": "Course integration & promotion"
         },
         "note": {
-          "zh": "整合 231 筆課程建置查詢系統，策劃 6 大課群與推廣活動。",
-          "en": "Built a 231-course lookup system; curated 6 clusters and outreach events."
+          "zh": "整合 231 筆課程建置查詢系統，策劃 6 大課群；從零啟動媒體素養推廣、「台灣故事便當屋」與 ETC 英語交流。",
+          "en": "Built a 231-course lookup system and curated 6 clusters; launched media-literacy outreach, the Taiwan Story Bento series and ETC from scratch."
         }
       },
       {

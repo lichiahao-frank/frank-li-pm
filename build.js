@@ -46,7 +46,16 @@ const listItems = (o) => {
 const pad2 = (n) => String(n).padStart(2, '0');
 
 // 允許標題用 \n 指定斷行(只用於標題,避免中文詞被拆開)
-const lines = (s) => esc(s).split('\n').join('<br>');
+const lines = (s) => {
+  // 斷行兩側若是英數字,保留一個空格,讓列印(不換行)時英文與中文之間仍有半形空格
+  const parts = String(s).split('\n');
+  return parts.map((p, i) => {
+    if (i === parts.length - 1) return esc(p);
+    const next = parts[i + 1] || '';
+    const sp = /[A-Za-z0-9]$/.test(p) || /^[A-Za-z0-9]/.test(next) ? ' ' : '';
+    return esc(p) + sp + '<br>';
+  }).join('');
+};
 const biLines = (o) => o ? `<span class="t"><span lang="zh">${lines(zh(o))}</span><span lang="en">${lines(en(o))}</span></span>` : '';
 
 // 防爬蟲編碼:字串反轉後轉 base64。main.js 以相反步驟解碼。
@@ -91,7 +100,7 @@ const jsonld = {
   description: en(meta.description),
   url: content.site.url,
   sameAs: [content.site.linkedin],
-  knowsAbout: ['Project Management', 'AI Adoption', 'AI Application Planning', 'Digital Transformation', 'Healthy Ageing', 'ESG'],
+  knowsAbout: ['Project Management', 'AI Adoption', 'AI Application Planning', 'Digital Transformation', 'Healthy Ageing', 'Education'],
   hasCredential: content.credentials.certifications.map((c) => ({
     '@type': 'EducationalOccupationalCredential',
     name: en(c.name),
@@ -128,7 +137,7 @@ const S = H.signature;
 const badges = H.badges.map((b) => `<li class="badge">${bi(b)}</li>`).join('');
 const actions = H.actions.map((a) => {
   const cls = 'btn' + (a.primary ? ' btn--primary' : '');
-  if (a.type === 'print') return `<button type="button" class="${cls}" data-print>${bi(a.label)}</button>`;
+  if (a.type === 'print') return `<button type="button" class="${cls} btn--print" data-print="${esc(a.mode || 'full')}">${bi(a.label)}</button>`;
   const ext = a.type === 'link' ? ' target="_blank" rel="noopener"' : '';
   return `<a class="${cls}" href="${esc(a.href)}"${ext}>${bi(a.label)}</a>`;
 }).join('');
@@ -314,7 +323,7 @@ const linkCard = (kind, label, value, href) => `
   <li class="contact-card reveal">
     <span class="contact-card__icon">${icon[kind]}</span>
     <span class="contact-card__label">${bi(label)}</span>
-    <span class="contact-card__value"><a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)} ↗</a></span>
+    <span class="contact-card__value"><a href="${esc(href)}" target="_blank" rel="noopener">${esc(value)}<span class="ext" aria-hidden="true"> ↗</span></a></span>
   </li>`;
 
 const contactCards = [

@@ -56,11 +56,21 @@
     btn.addEventListener('click', function () { revealContact(btn, true); });
   });
 
-  // --- 下載一頁履歷:列印前先顯示全部聯絡方式,再開列印對話框 --------------
+  // --- 履歷列印:一頁式(one)/ 完整(full) -----------------------------------
+  // 以 <html data-print="one|full"> 切換 print.css 的兩種版型;
+  // 直接按 Cmd+P 時沒有此屬性,預設印完整版。
+  // 網址加 ?print=one 或 ?print=full 可預先指定版型(供產生 PDF 檔用)。
   window.addEventListener('beforeprint', revealAll);
+  window.addEventListener('afterprint', function () { root.removeAttribute('data-print'); });
   document.querySelectorAll('[data-print]').forEach(function (btn) {
-    btn.addEventListener('click', function () { revealAll(); window.print(); });
+    btn.addEventListener('click', function () {
+      revealAll();
+      root.setAttribute('data-print', btn.getAttribute('data-print') === 'one' ? 'one' : 'full');
+      window.print();
+    });
   });
+  var qp = /[?&]print=(one|full)\b/.exec(location.search);
+  if (qp) { root.setAttribute('data-print', qp[1]); revealAll(); }
 
   // --- 平滑錨點捲動 -------------------------------------------------------
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
