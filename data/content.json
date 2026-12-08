@@ -387,8 +387,8 @@
         "en": "Stakeholder matching system"
       },
       "context": {
-        "zh": "回憶促進計畫需將 89 位引導員與 30+ 據點、時段、對象條件配對，原本靠人工試算表逐筆比對。",
-        "en": "The programme had to match 89 facilitators against 30+ sites, time slots and eligibility rules — originally by hand in spreadsheets."
+        "zh": "回憶促進計畫需將 60+ 位講師與 30+ 據點、時段、對象條件配對，原本靠人工試算表逐筆比對。",
+        "en": "The programme had to match 60+ lecturers against 30+ sites, time slots and eligibility rules — originally by hand in spreadsheets."
       },
       "role": {
         "zh": "設計並建置媒合管理系統，把配對規則寫成可重複執行的流程。",
@@ -408,11 +408,11 @@
       },
       "results": {
         "zh": [
-          "89 位引導員與 30+ 據點的媒合由人工試算改為系統化流程，單次媒合改版時間大幅下降",
+          "60+ 位講師與 30+ 據點的媒合由人工試算改為系統化流程，單次媒合改版時間大幅下降",
           "配對條件與異動可追溯，降低漏配與重複派工"
         ],
         "en": [
-          "Matching 89 facilitators across 30+ sites moved from manual spreadsheets to a systematic flow, cutting the time per revision",
+          "Matching 60+ lecturers across 30+ sites moved from manual spreadsheets to a systematic flow, cutting the time per revision",
           "Criteria and changes became traceable, reducing mis-assignments"
         ]
       },
@@ -452,11 +452,11 @@
       },
       "results": {
         "zh": [
-          "約 1,200 筆問卷資料由人工登打改為 OCR 管道處理",
+          "約 200 份手寫問卷掃描檔由人工登打改為自動化管道，直接轉為結構化 Excel",
           "資料進場時間縮短，並保留可重跑的批次流程"
         ],
         "en": [
-          "Around 1,200 survey records moved from manual keying to an OCR pipeline",
+          "Around 200 handwritten survey scans moved from manual keying to an automated pipeline that outputs structured Excel",
           "Shortened data intake while keeping a re-runnable batch process"
         ]
       },
