@@ -1,67 +1,90 @@
-/* print.css — 一頁履歷列印樣式。
-   將全站重排為 A4 簡潔版本,由 Hero「下載一頁履歷 PDF」按鈕觸發 window.print()。
-   目標:1–2 頁,黑字白底,版面不破。 */
-@page { size: A4; margin: 14mm 15mm; }
+/* print.css — 一頁履歷列印樣式(Storytelling 版對應)。
+   由 Hero「下載一頁履歷 PDF」按鈕觸發;列印前 main.js 會先顯示電話與 Email。
+   目標:黑字白底、版面不破、聯絡方式完整。 */
+@page { size: A4; margin: 13mm 14mm; }
 
 @media print {
   :root {
-    --ink: #111; --ink-2: #333; --ink-3: #555; --line: #ccc;
-    --accent: #111; --accent-d: #111; --accent-soft: #eee; --bg: #fff; --bg-alt: #fff;
+    --text: #111; --text-2: #333; --text-3: #555; --line: #ccc;
+    --primary-ink: #111; --secondary-ink: #111; --tint: #fff; --surface: #fff;
+    --grad: linear-gradient(#111, #111);
   }
   html { scroll-behavior: auto; }
-  body { font-size: 10.5pt; line-height: 1.4; color: #111; background: #fff; }
+  body { font-size: 10pt; line-height: 1.45; color: #111; background: #fff; }
+  .js .reveal { opacity: 1 !important; transform: none !important; }
 
   /* 隱藏互動與裝飾元件 */
-  .nav, .foot, .hero__actions, .contact__actions,
-  .env__arrow, .skip-link, .nav__lang { display: none !important; }
-
-  /* 能力主張:列印時排成一行,節省版面 */
-  .caps { border: none; box-shadow: none; flex-direction: row; flex-wrap: wrap; gap: 0 4mm; margin-top: 2mm; }
-  .cap { border: none; padding: 0; animation: none; opacity: 1; gap: .4rem; }
-  .cap::before { display: none; }
-  .cap__label { font-size: 10pt; }
-
-  .section, .hero { padding-block: 0 !important; page-break-inside: avoid; }
-  .section { margin-bottom: 6mm; }
-  .section--alt, .section--contact { background: #fff !important; color: #111 !important; }
-  .section__title { font-size: 13pt; margin: 4mm 0 2mm; padding-left: 0; }
-  .section__title::before { display: none; }
-  .section--contact .section__title { color: #111 !important; }
+  .progress, .nav, .foot, .hero__actions, .hero__scroll, .hero__chapter,
+  .skip-link, .about__photo, .story__rail, .env:not(:last-child)::after,
+  .chapter--dark::before, .contact-card__icon, .reveal-btn { display: none !important; }
 
   .wrap { max-width: none; padding: 0; }
+  .hero, .chapter { padding-block: 0 !important; background: #fff !important; color: #111 !important; }
+  .chapter { margin-top: 5mm; }
+  .chapter__head { margin-bottom: 2mm; }
+  .chapter__no { display: none; }
+  .chapter__title { font-family: "Noto Sans TC", sans-serif; font-size: 12.5pt; font-weight: 900; border-bottom: 1px solid #999; padding-bottom: 1mm; }
 
-  /* Hero → 標題列 */
+  /* 序章 → 標題列 */
   .hero__grid { display: block; }
-  .hero__eyebrow { font-size: 9pt; color: #555; margin-bottom: 1mm; }
-  .hero__headline { font-size: 18pt; margin-bottom: 1.5mm; }
-  .hero__subhead { font-size: 10.5pt; max-width: none; margin-bottom: 2mm; color: #333; }
-  .badges { margin-bottom: 0; }
-  .badge { background: #eee !important; color: #111 !important; padding: .5mm 2mm; }
+  .hero__eyebrow { font-size: 9pt; margin-bottom: 1mm; color: #444; }
+  .hero__headline { font-family: "Noto Sans TC", sans-serif; font-size: 18pt; margin-bottom: 1.5mm; }
+  .hero__subhead { font-size: 10pt; max-width: none; margin-bottom: 2mm; color: #333; }
+  .badges { margin-bottom: 2mm; }
+  .badge { border: 1px solid #111 !important; color: #111 !important; padding: .4mm 2mm; }
+  .signature { border: none; box-shadow: none; padding: 0; }
+  .signature__kicker, .signature__nums { display: none; }
+  .signature__caption { margin-bottom: 1mm; color: #333; }
+  .signature__caption::before { content: "4 週 → 5 天:"; font-weight: 700; }
+  :root[data-lang="en"] .signature__caption::before { content: "4 weeks → 5 days: "; }
+  .caps { border: none; padding-top: 0; display: flex; flex-wrap: wrap; gap: 0 4mm; }
 
-  /* About */
+  /* 第一章 */
   .about__grid { display: block; }
-  .about__photo { display: none; }
+  .prose p { font-size: 10pt; line-height: 1.5; }
+  .prose p::first-letter { all: unset; }
 
-  /* Pillars → 一行帶過 */
-  .pillars { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2mm; }
-  .pillar { border: none; padding: 0; box-shadow: none; }
-  .pillar:hover { transform: none; box-shadow: none; }
+  /* 第二章 */
+  .pillars { grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .pillar { border: none; padding: 0; box-shadow: none !important; transform: none !important; }
+  .pillar__no { display: none; }
+  .pillar__title { font-size: 10.5pt; margin-bottom: .5mm; }
   .pillar__desc { font-size: 9pt; }
 
-  /* Cases */
-  .cases { gap: 3mm; }
-  .case { border: 1px solid #ccc; box-shadow: none; padding: 3mm 4mm; page-break-inside: avoid; }
-  .case__title { font-size: 12pt; }
-  .case__context { margin-bottom: 2mm; }
-  .case__grid { grid-template-columns: 1fr 1fr; gap: 4mm; }
-  .case__col--results { background: #f4f4f4 !important; padding: 2mm 3mm; }
-  .case__results li::before { content: "▸"; }
+  /* 第三章 */
+  .stories { gap: 3mm; }
+  .story { display: block; border: 1px solid #bbb; padding: 2.5mm 3.5mm; page-break-inside: avoid; }
+  .story__pillar { padding: 0; font-size: 8pt; margin-bottom: .5mm; }
+  .story__title { font-family: "Noto Sans TC", sans-serif; font-size: 11.5pt; margin-bottom: 1.5mm; }
+  .arc { grid-template-columns: 1.2fr 1fr; column-gap: 4mm; }
+  .arc__step { padding: 0 0 1.2mm 0; }
+  .arc__step::before, .arc__step::after { display: none !important; }
+  .arc__label { font-size: 8pt; margin-bottom: 0; }
+  .arc__payoff { border: none; box-shadow: none; background: #f3f3f3 !important; padding: 2mm 3mm; }
+  .arc__results li { padding-left: 1em; }
+  .arc__results li::before { content: "▸"; background: none; width: auto; height: auto; top: 0; }
 
-  .method__principle { font-size: 11pt; }
-  .env { border: none; padding: 0; }
-  .env__step { background: #111 !important; }
+  /* 第四章 */
+  .method__principle { padding-left: 0; margin-bottom: 2mm; }
+  .method__principle::before { display: none; }
+  .method__principle p { font-family: "Noto Sans TC", sans-serif; font-size: 10.5pt; }
+  .envs { grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+  .env { background: #fff; border: none; padding: 0; }
+  .env__step { display: none; }
+  .env__name { font-size: 10pt; margin-bottom: .5mm; }
+  .env__role { color: #333; font-size: 9pt; }
 
-  .contact__line { color: #333 !important; font-size: 11pt; }
+  /* 第五章 */
+  .cred__grid { grid-template-columns: 1fr 1.2fr; gap: 5mm; }
+  .cred__item { box-shadow: none !important; border: none; padding: 0 0 1mm 0; }
+  .cred__year { font-family: "Noto Sans TC", sans-serif; font-size: 10pt; }
+  .tl__item { padding-bottom: 2mm; }
 
+  /* 終章:聯絡方式完整列出 */
+  .contact__line { color: #333 !important; font-size: 10pt; margin-bottom: 2mm; }
+  .contact-cards { grid-template-columns: repeat(4, auto); gap: 1mm 6mm; justify-content: start; }
+  .contact-card { border: none; padding: 0; flex-direction: row; gap: 2mm; align-items: baseline; }
+  .contact-card__value { min-height: 0; font-size: 10pt; }
+  .contact-card__value a { color: #111; text-decoration: none; }
   a[href^="http"]::after { content: ""; }
 }

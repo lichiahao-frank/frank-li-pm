@@ -1,2 +1,3 @@
 .DS_Store
 data/content_backup_*.json
+_backup_*/

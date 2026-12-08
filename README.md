@@ -74,6 +74,17 @@ frank-li-pm/
 
 ## 待補 / 待確認(上線前請 Frank 逐項核對)
 
+### 2026-12-08 改版
+- 視覺改為 Storytelling 風格(Awesome Design Skills / storytelling):序章 → 第一～五章 → 終章,
+  案例改以「起・承・轉・合」呈現;字體 Abril Fatface(中文 Noto Serif TC)+ Inter + JetBrains Mono。
+- 已加入 iPAS AI 應用規劃師(初級)(2026):`hero.badges`、`credentials.certifications`、頁面標題與 JSON-LD。
+- 聯絡方式:電話、Email、LINE、LinkedIn。電話與 Email 在 HTML 中是編碼過的,訪客點擊才顯示
+  (擋一般爬蟲);按「下載一頁履歷」列印時會自動全部顯示。要改號碼請改 `content.json` 的
+  `contact.phone`(`display` 是顯示格式、`tel` 是撥號格式 +886…)。
+- 注意:原始資料 `data/content.json` 內是明碼,若 GitHub repo 是公開的,看得到原始碼的人仍讀得到。
+- 主標題可用 `\n` 指定斷行(目前中文版為三行),避免「打造」這類詞被拆開。
+- 改版前的檔案備份在 `_backup_20261208/`(不會推上 GitHub)。
+
 ### 已確認(2026-07-12)
 - 引導員人數全站統一為 **90 位**(案例 02、案例 05)。
 - 星展銀行 550 萬新幣 / 全亞洲 7 地:Frank 確認該數字已見於新加坡媒體報導,可公開。
@@ -84,8 +95,6 @@ frank-li-pm/
 - **所有量化數字** 需與 LinkedIn、104 三處一致(BRIEF 第 6.1 節口徑對照表)。
 - **合規檢核**(BRIEF 第 7 節):現有內容僅描述方法與流程規模,未放未發表研究的
   成效統計,亦無參與者個資,符合此原則;上線前請再確認一次。
-- **iPAS**:11/7 通過取得正式證書後,於 `content.json` 的 `hero.badges` 與
-  `credentials.certifications` 加入「iPAS AI 應用規劃師(初級)」。
 - **多益 735**:依規則暫不上架,待重考達標後再於 `credentials` 補上。
 - **形象照**:目前使用 `0-專業形象照.png` 轉出的 WebP;若要換半身素背景照,
   覆蓋 `assets/img/portrait.webp`(寬 ≤ 1600px)即可。
@@ -107,9 +116,9 @@ frank-li-pm/
 
 ## 設計備忘
 
-- 配色:科技藍 `#0066FF` + 白 `#FFFFFF` + 黑 `#0D0D0D`。單一強調色,其餘留白克制。
-- 對比度:科技藍對白 4.83:1、黑對白 19.4:1,均通過 WCAG AA(BRIEF 4.4 節)。
-- 字體:標題與數字 Space Grotesk,內文 Noto Sans TC(中文主標 900 字重)。
+- 配色(Storytelling 版):primary `#3B82F6`、secondary `#8B5CF6`、文字 `#111827`、底 `#FFFFFF`。
+- 對比度:原色對白底不足 4.5:1,小字一律改用加深版 `#2563EB`(5.17:1)與 `#7C3AED`(5.70:1),通過 WCAG AA。
+- 字體:標題 Abril Fatface(中文退回 Noto Serif TC 900),內文 Inter + Noto Sans TC,標籤 JetBrains Mono。
 - 沿用 typeUI(Vibrant)的 type scale(14/16/18/24/32/40)與 spacing scale(2/4/8/12/16/24/32/48);
   未採其陶土輔色與 Fascinate 展示字體(牴觸 BRIEF 4.1 節禁令)。
 - Hero 記憶點:右側四項能力主張卡(依序淡入,尊重 `prefers-reduced-motion`)。

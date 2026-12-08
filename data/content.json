@@ -7,16 +7,16 @@
     "linkedin": "https://www.linkedin.com/in/franklichiahaopm/",
     "meta": {
       "title": {
-        "zh": "李家豪 Frank Li|能打造 AI 工作流的專案經理 PMP",
-        "en": "Frank Li | AI-Enabled Project Manager, PMP"
+        "zh": "李家豪 Frank Li|能打造 AI 工作流的專案經理 PMP・iPAS AI 應用規劃師",
+        "en": "Frank Li | AI-Enabled Project Manager, PMP & iPAS AI Application Planner"
       },
       "description": {
-        "zh": "李家豪 Frank Li，能親手打造 AI 工作流的專案經理（PMP）。專注高齡、教育、非營利與 ESG 領域的數位轉型與 AI 導入，把跨國統計報告產製週期從 4 週壓到 5 天。",
-        "en": "Frank Li — an AI-enabled project manager (PMP) who builds workflows, not just decks. Digital transformation and AI adoption across ageing, education, non-profit and ESG. Cut a cross-border reporting cycle from 4 weeks to 5 days."
+        "zh": "李家豪 Frank Li，能親手打造 AI 工作流的專案經理（PMP、iPAS AI 應用規劃師）。專注高齡、教育、非營利與 ESG 領域的數位轉型與 AI 導入，把跨國統計報告產製週期從 4 週壓到 5 天。",
+        "en": "Frank Li — an AI-enabled project manager (PMP, iPAS AI Application Planner) who builds workflows, not just decks. Digital transformation and AI adoption across ageing, education, non-profit and ESG. Cut a cross-border reporting cycle from 4 weeks to 5 days."
       },
       "keywords": {
-        "zh": "專案經理, PMP, AI 導入, 數位轉型, 高齡, 健康促進, 跨國專案, ESG, AI 工作流, Project Manager, AI workflow",
-        "en": "Project Manager, PMP, AI adoption, digital transformation, ageing, health promotion, cross-border programme, ESG, AI workflow"
+        "zh": "專案經理, PMP, AI 導入, 數位轉型, 高齡, 健康促進, 跨國專案, ESG, AI 工作流, Project Manager, AI workflow, iPAS, AI 應用規劃師",
+        "en": "Project Manager, PMP, AI adoption, digital transformation, ageing, health promotion, cross-border programme, ESG, AI workflow, iPAS, AI Application Planner"
       }
     }
   },
@@ -57,42 +57,46 @@
     },
     "section_titles": {
       "pillars": {
-        "zh": "三項能力主張",
-        "en": "Three Strengths"
+        "zh": "三種能力，一個主角",
+        "en": "Three strengths, one protagonist"
       },
       "cases": {
-        "zh": "案例",
-        "en": "Selected Work"
+        "zh": "七個故事",
+        "en": "Seven stories"
       },
       "method": {
-        "zh": "工作方法",
-        "en": "How I Work"
+        "zh": "我怎麼工作",
+        "en": "How I work"
       },
       "credentials": {
-        "zh": "證照與經歷",
-        "en": "Credentials & Experience"
+        "zh": "一路走來",
+        "en": "The road so far"
       },
       "contact": {
-        "zh": "聯絡我",
-        "en": "Get in Touch"
+        "zh": "下一章，一起寫",
+        "en": "Let's write the next chapter"
+      },
+      "about": {
+        "zh": "起點：我是誰",
+        "en": "Where it begins"
       }
     },
     "labels": {
       "context": {
-        "zh": "情境",
-        "en": "Context"
+        "zh": "起・挑戰",
+        "en": "The challenge"
       },
       "role": {
-        "zh": "我的角色",
-        "en": "Role"
+        "zh": "承・我的角色",
+        "en": "My role"
       },
       "actions": {
-        "zh": "作法",
-        "en": "What I did"
+        "zh": "轉・我怎麼做",
+        "en": "The turn"
       },
       "results": {
-        "zh": "量化成果",
-        "en": "Results"
+        "zh": "合・結局",
+        "en": "The payoff"
       },
       "email_me": {
         "zh": "寄信給我",
@@ -113,16 +117,74 @@
       "experience": {
         "zh": "經歷時間軸",
         "en": "Experience"
+      },
+      "phone": {
+        "zh": "電話",
+        "en": "Phone"
+      },
+      "email": {
+        "zh": "Email",
+        "en": "Email"
+      },
+      "line": {
+        "zh": "LINE",
+        "en": "LINE"
+      },
+      "show_phone": {
+        "zh": "點擊顯示電話",
+        "en": "Show phone number"
+      },
+      "show_email": {
+        "zh": "點擊顯示 Email",
+        "en": "Show email"
+      },
+      "add_line": {
+        "zh": "加 LINE 好友",
+        "en": "Add on LINE"
+      },
+      "scroll_hint": {
+        "zh": "往下讀故事",
+        "en": "Scroll to read"
+      }
+    },
+    "chapters": {
+      "prologue": {
+        "zh": "序章",
+        "en": "Prologue"
+      },
+      "about": {
+        "zh": "第一章",
+        "en": "Chapter 01"
+      },
+      "pillars": {
+        "zh": "第二章",
+        "en": "Chapter 02"
+      },
+      "cases": {
+        "zh": "第三章",
+        "en": "Chapter 03"
+      },
+      "method": {
+        "zh": "第四章",
+        "en": "Chapter 04"
+      },
+      "credentials": {
+        "zh": "第五章",
+        "en": "Chapter 05"
+      },
+      "contact": {
+        "zh": "終章",
+        "en": "Epilogue"
       }
     }
   },
   "hero": {
     "eyebrow": {
-      "zh": "李家豪 Frank Li ・ PMP",
-      "en": "Frank Li ・ PMP"
+      "zh": "李家豪 Frank Li ・ PMP ・ iPAS AI 應用規劃師",
+      "en": "Frank Li ・ PMP ・ iPAS AI Application Planner"
     },
     "headline": {
-      "zh": "能親手打造 AI 工作流的專案經理",
+      "zh": "能親手打造\nAI 工作流的\n專案經理",
       "en": "A project manager who builds the AI workflow himself"
     },
     "subhead": {
@@ -151,6 +213,10 @@
       {
         "zh": "PMP 國際專案管理師（2025）",
         "en": "PMP (2025)"
+      },
+      {
+        "zh": "iPAS AI 應用規劃師（初級）（2026）",
+        "en": "iPAS AI Application Planner — Entry Level (2026)"
       }
     ],
     "actions": [
@@ -178,7 +244,31 @@
           "en": "Download 1-page résumé"
         }
       }
-    ]
+    ],
+    "signature": {
+      "kicker": {
+        "zh": "一個故事的開場",
+        "en": "How the story opens"
+      },
+      "from": {
+        "num": "4",
+        "unit": {
+          "zh": "週",
+          "en": "weeks"
+        }
+      },
+      "to": {
+        "num": "5",
+        "unit": {
+          "zh": "天",
+          "en": "days"
+        }
+      },
+      "caption": {
+        "zh": "跨國統計報告的產製週期。我把它從人工彙整，改寫成一條會自己運轉的產線。",
+        "en": "The cross-border reporting cycle — rewritten from manual compilation into a production line that runs on its own."
+      }
+    }
   },
   "intro": {
     "photo": {
@@ -579,6 +669,17 @@
     "certifications": [
       {
         "name": {
+          "zh": "iPAS AI 應用規劃師（初級）",
+          "en": "iPAS AI Application Planner (Entry Level)"
+        },
+        "issuer": {
+          "zh": "經濟部 iPAS 產業人才能力鑑定",
+          "en": "Ministry of Economic Affairs (MOEA), iPAS"
+        },
+        "year": "2026"
+      },
+      {
+        "name": {
           "zh": "PMP 國際專案管理師",
           "en": "PMP — Project Management Professional"
         },
@@ -662,10 +763,16 @@
   },
   "contact": {
     "line": {
-      "zh": "如果你正在找一位能把 AI 真的落地成工作流的專案經理，歡迎聊聊。",
-      "en": "If you're looking for a PM who actually turns AI into working workflows, let's talk."
+      "zh": "如果你正在找一位能把 AI 真的落地成工作流的專案經理，這個故事的下一章，歡迎一起寫。",
+      "en": "If you're looking for a PM who actually turns AI into working workflows, let's write the next chapter together."
     },
     "email": "lichiahao.frank@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/franklichiahaopm/"
+    "linkedin": "https://www.linkedin.com/in/franklichiahaopm/",
+    "phone": {
+      "display": "0912-479-564",
+      "tel": "+886912479564"
+    },
+    "line_id": "lichiahao.frank",
+    "line_url": "https://line.me/ti/p/~lichiahao.frank"
   }
 }
